@@ -1,16 +1,16 @@
 export const education = [
   {
-    period: "2024 - 2026",
+    period: "Sep 2024 – Expected Mar 2027",
     degree: "MSc in Computer Science and Information Technology",
     focus: "AI and Data Engineering",
     institution: "Ca' Foscari University of Venice",
-    detail: "Graduate study in machine learning, AI, data management, NLP, time series and optimisation. Italian Government MAECI Scholar."
+    detail: "Coursework completed; MSc thesis in progress. Weighted average: 27.13/30. Italian Government MAECI Scholar (2024–2026)."
   },
   {
-    period: "2018 - 2022",
+    period: "Jul 2018 – Sep 2022",
     degree: "BSc in Computer Science and Engineering",
     focus: "Computer Science and Engineering",
     institution: "Northern University of Business and Technology Khulna",
-    detail: "Undergraduate foundation in computer science, deep learning and applied machine-learning research."
+    detail: "CGPA: 3.959/4.00. Foundation in computer science, deep learning and applied machine learning research."
   }
 ];
